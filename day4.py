@@ -17,4 +17,4 @@ elif uptime>=98:
     refund=bill*0.10
 else:
     refund=bill*0.25
-    print("refund amount",refund)
+    print("refund amount",refund)  
