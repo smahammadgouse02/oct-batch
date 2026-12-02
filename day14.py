@@ -4,7 +4,7 @@ t = int(input('Enter the duration: '))
 r = 10
 si = (p * t * r) / 100
 
-print('Simple interest =', si)
+print('Simple interest =', si)1001
 print('Please provide a numerical value')
 
 
